@@ -1,0 +1,50 @@
+[
+  {
+    "id": "clara-voice-assistant",
+    "title": "Clara — Personal Voice Assistant",
+    "window_label": "clara_assistant.py",
+    "category": "python",
+    "short_description": "A smart Python-based desktop voice assistant for tasks, web searches, and voice control.",
+    "long_description": "Clara is an interactive Python-based voice assistant built with speech synthesis and recognition. It can greet users, announce real-time date/time, launch target web applications, and conduct automated internet queries through natural voice commands.",
+    "tech": ["Python", "pyttsx3", "SpeechRecognition", "WebBrowser API", "Automation"],
+    "live_url": null,
+    "github_url": "https://github.com/Shri-Raksha2107/OIBSIP/tree/master/Voice%20Assistant",
+    "image": null
+  },
+  {
+    "id": "retro-desktop-portfolio",
+    "title": "Retro Desktop OS Portfolio",
+    "window_label": "raksha_os.app",
+    "category": "web",
+    "short_description": "A retro macOS-inspired desktop operating system portfolio with draggable windows and live terminal.",
+    "long_description": "An interactive desktop simulation environment built with vanilla JS and CSS3 featuring draggable/minimizable retro windows, dock launcher, interactive command terminal, dynamic project loading via FastAPI, and an SQLite-backed contact mailer.",
+    "tech": ["FastAPI", "Python", "JavaScript", "HTML5", "CSS3", "SQLite"],
+    "live_url": "https://github.com/Shri-Raksha2107/Portfolio",
+    "github_url": "https://github.com/Shri-Raksha2107/Portfolio",
+    "image": null
+  },
+  {
+    "id": "bmi-calculator",
+    "title": "BMI Calculator",
+    "window_label": "bmi_calculator.py",
+    "category": "python",
+    "short_description": "A Python application calculating Body Mass Index supporting metric and imperial unit systems.",
+    "long_description": "A lightweight calculation utility allowing users to calculate BMI with validation, classification metrics (underweight, normal, overweight, obese), and immediate visual feedback on body composition benchmarks.",
+    "tech": ["Python", "CLI", "Math Logic", "Data Validation"],
+    "live_url": null,
+    "github_url": "https://github.com/Shri-Raksha2107/OIBSIP/tree/master/BMIcalculator",
+    "image": null
+  },
+  {
+    "id": "random-password-generator",
+    "title": "Random Password Generator",
+    "window_label": "password_gen.py",
+    "category": "python",
+    "short_description": "A cryptographically-strong configurable random password generator.",
+    "long_description": "Generates randomized secure passwords based on user preferences including length, uppercase, lowercase, numbers, and special symbols, enforcing strict entropy standards.",
+    "tech": ["Python", "Secrets", "Security", "String Logic"],
+    "live_url": null,
+    "github_url": "https://github.com/Shri-Raksha2107/OIBSIP/tree/master/RandomPassword",
+    "image": null
+  }
+]
